@@ -1,2 +1,6 @@
 # YT_Project
-Devs:
+## Componentes:
+* Benicio
+* Gilvan
+* Luiz
+* Vanderson
