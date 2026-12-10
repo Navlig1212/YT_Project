@@ -13,7 +13,7 @@ body {
 
 header {
     padding: 15px;
-    border-bottom: 1px solid #ddd;
+    border-bottom: 1px solid #111010;
 }
 
 /* Barra lateral */
@@ -37,7 +37,7 @@ header {
 }
 
 .item:hover {
-    background-color: #e5e5e5;
+    background-color: #111010;
 }
 
 .item span {
@@ -50,7 +50,7 @@ header {
 
 .sidebar hr {
     border: none;
-    border-top: 1px solid #ddd;
+    border-top: 1px solid #181717;
     margin: 12px 0;
 }
 
