@@ -1,9 +1,60 @@
-body {
-    background-color: black;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+}
 
-.grade_video_youtobas{
-    margin:auto;
-    padding:auto;
+/* Barra de pesquisa */
+
+header {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Barra lateral */
+
+.sidebar {
+    width: 240px;
+    height: calc(100vh - 65px);
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.item:hover {
+    background-color: #e5e5e5;
+}
+
+.item span {
+    font-size: 20px;
+}
+
+.item p {
+    font-size: 14px;
+}
+
+.sidebar hr {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 12px 0;
+}
+
+.sidebar h3 {
+    font-size: 16px;
+    padding: 10px;
 }
