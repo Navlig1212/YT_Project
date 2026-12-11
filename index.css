@@ -84,11 +84,10 @@ header button {
 
 .sidebar {
     width: 240px;
-    height: calc(100vh - 65px);
+    align-self: stretch;
     padding: 0 1px 1px 1px;
     display: flex;
     flex-direction: column;
-    overflow-y: auto;
     background: linear-gradient(to right, #626360, #181616);
     margin: 0;
 }
